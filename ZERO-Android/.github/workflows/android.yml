@@ -25,9 +25,10 @@ jobs:
 
       - name: Build debug APK
         run: gradle assembleDebug
+        working-directory: ZERO-Android
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: ZERO-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: ZERO-Android/app/build/outputs/apk/debug/app-debug.apk
