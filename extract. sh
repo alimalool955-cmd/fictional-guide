@@ -1,0 +1,14 @@
+
+#!/bin/bash
+set -e
+
+ZIP_FILE="ZERO-Android-Starter.zip"
+
+if [ ! -f "$ZIP_FILE" ]; then
+  echo "ZIP file not found!"
+  exit 1
+fi
+
+unzip -o "$ZIP_FILE" -d extracted
+
+echo "Extraction completed successfully!"
